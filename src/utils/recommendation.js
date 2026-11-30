@@ -1,5 +1,6 @@
 export function rankActivities(activities, mood, budgetLimit, company) {
   return activities
+    .filter((activity) => activity.price <= budgetLimit)
     .map((activity) => {
       let score = activity.baseMatch
 
