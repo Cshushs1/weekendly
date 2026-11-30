@@ -12,11 +12,8 @@ export function rankActivities(activities, mood, budgetLimit, company) {
         score -= 5
       }
 
-      if (activity.price <= budgetLimit) {
-        score += 3
-      } else {
-        score -= 12
-      }
+      // All remaining activities satisfy the budget constraint.
+      score += 3
 
       if (activity.weather === 'Indoor') {
         score += 2
