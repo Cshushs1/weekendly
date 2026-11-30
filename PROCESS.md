@@ -194,3 +194,108 @@ This iteration moved the project toward a clearer connection between user action
 The most useful improvements were those that supported the main planning task: keeping saved information, making random selection behave meaningfully and allowing users to remove unwanted itinerary stops.
 
 The next priority is to complete the user test, respond to observed usability issues and verify the main flow from a fresh setup before adding more features.
+
+## 11. Final Quality Assurance and Delivery
+
+### Testing Strategy
+
+The final development stage focused on reliability,
+interaction consistency and verification rather than
+introducing additional features.
+
+The testing strategy combined unit testing,
+end-to-end browser testing, manual acceptance testing
+and automated continuous integration.
+
+### Test-Driven Development
+
+Budget handling and recommendation logic were
+covered by unit tests. Failing tests were introduced
+to identify expected behaviour before implementation
+changes and subsequent refactoring.
+
+### End-to-End Testing
+
+Playwright was integrated to verify the main user
+journey, including:
+
+- Website loading and React rendering.
+- Mobile viewport rendering.
+- Weekend planner entry.
+- Activity recommendations.
+- Saving and removing activities.
+- Saved activity persistence after page reload.
+- Starting a weekend plan.
+- Check-in and review controls.
+- Weekend guide generation.
+- Weekend guide persistence.
+
+Final result: 15 out of 15 automated browser
+tests passed.
+
+### Manual Acceptance Testing
+
+The deployed website was manually checked against
+nine functional acceptance criteria.
+
+Final result: 9 out of 9 checks passed.
+
+This verification was a functional acceptance check,
+not an independent usability study with target users.
+
+### Continuous Integration
+
+GitHub Actions was configured to automate testing,
+linting, production builds and browser verification.
+
+All four pull request checks passed before
+Pull Request #1 was merged into the main branch.
+
+### Dependency Security
+
+Dependency vulnerabilities identified during
+development were addressed, followed by regression
+testing.
+
+The final npm audit reported zero vulnerabilities
+at the time of verification.
+
+### Deployment and Integration
+
+The tested development branch was successfully
+merged into main. The deployed website was then
+verified through manual acceptance testing.
+
+### Remaining Limitations
+
+The earlier limitations remain part of the prototype
+development record. Budget behaviour has since been
+revised and tested.
+
+Browser-local persistence does not represent a
+production database or independent user accounts.
+Social features remain prototype demonstrations.
+
+Independent user research, comprehensive accessibility
+testing and broader cross-browser compatibility
+remain areas for future evaluation.
+
+### Final Reflection
+
+The final iteration shifted the project from an
+interactive prototype towards a more systematically
+verified web application.
+
+The most important improvement was not the number
+of features, but the reliability of the connection
+between user input, program response and visible
+feedback.
+
+Automated testing, regression testing and continuous
+integration provided a more structured approach to
+identifying problems and maintaining interaction
+consistency.
+
+The project also demonstrated the importance of
+distinguishing implemented functionality, verified
+behaviour and future development opportunities.
