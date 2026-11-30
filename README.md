@@ -218,3 +218,40 @@ Further development decisions and actual user-testing observations should be rec
 GitHub: [Cshushs1](https://github.com/Cshushs1)
 
 A course project exploring user input, meaningful program responses and clear interaction feedback.
+
+---
+
+## Testing and Quality Assurance
+
+WEEKENDLY uses automated testing and continuous
+integration to improve application reliability.
+
+### Testing Results
+
+| Category | Result |
+| --- | --- |
+| Unit Tests (Vitest) | 12/12 PASS |
+| End-to-End Tests (Playwright) | 15/15 PASS |
+| Total Automated Tests | 27/27 PASS |
+| Manual Acceptance Testing | PASS |
+
+### Run Tests Locally
+
+- npm test — Run unit tests
+- npm run lint — Check code quality
+- npm run build — Generate production build
+- npm run test:e2e — Run browser tests
+- npm audit — Check dependency vulnerabilities
+
+### Continuous Integration
+
+GitHub Actions automatically validates the project
+through unit tests, linting, production builds,
+and browser-based testing.
+
+### Development Process
+
+See [PROCESS.md](PROCESS.md) for the development
+history, testing methodology, TDD workflow,
+and project reflection.
+
